@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Shop Website Redesign",
+  "description": "An interactive premium dark-themed portfolio redesign and comprehensive UX Case Study of a local coffee shop with a built-in interactive ordering system, before/after slider, and design system playground.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
